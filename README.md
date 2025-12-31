@@ -1,16 +1,16 @@
-## Hi there 👋
+# Mohammad Yasin Almasi
 
-<!--
-**MohammadYasinAlmasi/MohammadYasinAlmasi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Academic Preparation Portfolio
 
-Here are some ideas to get you started:
+I am preparing for graduate studies and systematically documenting my academic journey, learning process, and progress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+- Structured academic roadmap planning
+- Self-directed and research-oriented learning
+- Language preparation for academic studies
+- Reflective documentation of progress
+
+### Purpose of This Portfolio
+This GitHub profile serves as a public academic portfolio to demonstrate consistency, self-discipline, and long-term academic commitment.
+
+📌 More detailed documentation and reports will be added gradually.
